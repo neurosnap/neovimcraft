@@ -43,7 +43,7 @@ const createAds = () => {
 	return `
 <div class="ad">
   <div><a href="https://pico.sh/pgs">pgs.sh</a></div>
-  <div>Deploy static sites with a single command. rsync and you're live.</div>
+  <div>Deploy static sites with rsync</div>
 </div>
 
 <div class="ad">
@@ -53,7 +53,7 @@ const createAds = () => {
 
 <div class="ad">
   <div><a href="https://prose.sh">prose.sh</a></div>
-  <div>Write your blog with markdown. rsync and you're live.</div>
+  <div>Publish a blog with markdown and rsync</div>
 </div>
 
 <div class="ad">
