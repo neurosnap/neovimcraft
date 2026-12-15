@@ -405,6 +405,12 @@
 			"username": "NicolasGB",
 			"repo": "jj.nvim",
 			"tags": ["plugin", "jj"]
+		},
+		{
+			"type": "github",
+			"username": "Autotouch-AI",
+			"repo": "autotouch.nvim",
+			"tags": ["plugin", "workflow", "utility"]
 		}
 	]
 }
